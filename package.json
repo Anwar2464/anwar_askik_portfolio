@@ -1,0 +1,16 @@
+{
+  "name": "anwar-askik-portfolio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node src/sims.test.mjs",
+    "build": "esbuild src/app.js src/scene.js src/style.css --bundle --minify --format=iife --target=es2020 --loader:.woff2=file --asset-names=fonts/[name] --outdir=assets"
+  },
+  "devDependencies": {
+    "@fontsource-variable/geist-mono": "^5.3.1",
+    "@fontsource-variable/host-grotesk": "^5.3.1",
+    "esbuild": "^0.28.2",
+    "gsap": "^3.15.1",
+    "three": "^0.187.0"
+  }
+}

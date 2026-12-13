@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="CV d’Anwar Askik, étudiant ingénieur en informatique à l’EMSI Tanger" />
+    <title>CV Anwar Askik</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <style>
+      :root { --navy: #132c4a; --blue: #1f67ab; --text: #33404f; }
+      * { box-sizing: border-box; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+      @view-transition { navigation: auto; }
+      body { margin: 0; background: #e9edff; color: var(--text); font: 13px/1.5 "Segoe UI", Arial, sans-serif; }
+      h1, h2, h3, p, ul { margin: 0; padding: 0; }
+      .toolbar { display: flex; justify-content: center; gap: 12px; padding: 20px; }
+      .toolbar a { padding: 12px 20px; border-radius: 10px; background: #fff; color: var(--navy); font-size: 15px; font-weight: 600; text-decoration: none; }
+      .toolbar a:first-child { background: linear-gradient(100deg, #2f6bff, #7b4dff); color: #fff; }
+      .toolbar a:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
+      .cv { width: 210mm; min-height: 297mm; margin: 0 auto 32px; padding: 12mm; background: #fff; box-shadow: 0 12px 40px rgba(19, 44, 74, 0.16); }
+      header { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 16px 20px 16px 28px; background: var(--navy); color: #fff; }
+      h1 { font-size: 32px; line-height: 1.2; }
+      header p { margin-top: 4px; color: #d5e3f1; }
+      header img { width: 120px; height: 120px; border-radius: 50%; object-fit: cover; object-position: 50% 12%; }
+      .grid { display: grid; grid-template-columns: 56mm 1fr; gap: 24px; margin-top: 16px; }
+      aside { padding: 20px; background: var(--blue); color: #fff; }
+      aside a { color: inherit; text-decoration: none; overflow-wrap: anywhere; }
+      h2 { margin: 20px 0 6px; font-size: 15px; color: var(--blue); }
+      aside h2 { color: #fff; font-size: 14px; }
+      h2:first-child { margin-top: 0; }
+      h3 { margin-top: 10px; font-size: 13.5px; color: var(--navy); }
+      ul { padding-left: 14px; }
+      .main { padding-top: 12px; }
+      @media (max-width: 800px) {
+        .cv { width: 100%; padding: 16px; margin: 0; box-shadow: none; }
+        .grid { grid-template-columns: 1fr; }
+        header { flex-direction: column-reverse; align-items: flex-start; padding: 20px; }
+      }
+      @media print {
+        @page { size: A4; margin: 0; }
+        body { background: #fff; }
+        .toolbar { display: none; }
+        .cv { margin: 0; box-shadow: none; min-height: 0; font-size: 12px; line-height: 1.4; }
+        h2 { margin-top: 15px; }
+        h3 { margin-top: 7px; font-size: 12.5px; }
+      }
+    </style>
+  </head>
+  <body>
+    <nav class="toolbar" aria-label="Actions du CV">
+      <a href="assets/CV_Anwar_Askik.pdf" download>Télécharger en PDF</a>
+      <a href="index.html">Retour au portfolio</a>
+    </nav>
+    <main class="cv">
+      <header>
+        <div>
+          <h1>Anwar Askik</h1>
+          <p>Étudiant ingénieur en informatique</p>
+          <p>IA • Développement web • Robotique • Systèmes embarqués</p>
+        </div>
+        <img src="assets/anwar-askik.jpg" alt="Portrait d’Anwar Askik" />
+      </header>
+      <div class="grid">
+        <aside>
+          <h2>Contact</h2>
+          <p>Tanger, Maroc</p>
+          <p><a href="tel:+212669522270">0669 52 22 70</a></p>
+          <p><a href="mailto:askikanwar2464@gmail.com">askikanwar2464@gmail.com</a></p>
+          <h2>Formation</h2>
+          <p>3ème année — Sciences de l’Ingénieur</p>
+          <p>Option Informatique</p>
+          <p>EMSI Tanger — En cours</p>
+          <h2>Compétences techniques</h2>
+          <ul>
+            <li>Programmation informatique</li>
+            <li>Développement Web : HTML5, JavaScript</li>
+            <li>Bases de données</li>
+            <li>Intelligence Artificielle &amp; IA responsable</li>
+            <li>Linux / UNIX</li>
+            <li>Robotique &amp; systèmes embarqués</li>
+            <li>Arduino &amp; commande Bluetooth</li>
+            <li>Automatisation industrielle</li>
+            <li>Gestion de projet Agile</li>
+          </ul>
+          <h2>Compétences professionnelles</h2>
+          <ul>
+            <li>Pensée critique</li>
+            <li>Résolution de problèmes</li>
+            <li>Organisation &amp; planification</li>
+            <li>Travail en équipe</li>
+            <li>Autonomie et adaptabilité</li>
+          </ul>
+          <h2>Langues</h2>
+          <p>Arabe : Langue maternelle</p>
+          <p>Français : Courant</p>
+          <p>Anglais : Intermédiaire</p>
+          <h2>Centres d’intérêt</h2>
+          <p>Intelligence Artificielle • Robotique • Innovation • Technologies numériques</p>
+        </aside>
+        <div class="main">
+          <h2>Profil</h2>
+          <p>Étudiant ingénieur en 3ème année à l’EMSI Tanger, option Informatique, passionné par le développement informatique, l’Intelligence Artificielle et la robotique. Mon parcours combine programmation, automatisation et conception de solutions techniques. À travers mes projets académiques et mes certifications, je développe un profil polyvalent, curieux et orienté vers l’innovation. Je souhaite contribuer à des projets concrets dans un environnement professionnel.</p>
+          <h2>Expérience professionnelle</h2>
+          <h3>Stage de 2 mois — ITD ARM / Environnement Renault</h3>
+          <ul>
+            <li>Participation à des activités d’automatisation et de programmation industrielle.</li>
+            <li>Mise en pratique des connaissances techniques dans un contexte professionnel.</li>
+            <li>Découverte et contribution à des travaux liés aux systèmes automatisés.</li>
+          </ul>
+          <h2>Projets académiques</h2>
+          <h3>Plateforme web de gestion des tâches pédagogiques — EMSI</h3>
+          <ul>
+            <li>Conception et développement d’une plateforme destinée aux enseignants et étudiants de l’EMSI, comme alternative à Classroom adaptée à l’établissement.</li>
+            <li>Organisation des fonctionnalités selon les besoins pédagogiques.</li>
+            <li>Conception et utilisation d’une base de données dédiée à la gestion des utilisateurs et des tâches.</li>
+            <li>Projet mené à bien.</li>
+          </ul>
+          <h3>Robot mobile à commande Bluetooth</h3>
+          <ul>
+            <li>Conception et programmation d’un robot mobile basé sur Arduino.</li>
+            <li>Commande des déplacements à distance via Bluetooth.</li>
+          </ul>
+          <h3>Robot suiveur de ligne</h3>
+          <ul>
+            <li>Réalisation d’un robot autonome capable de suivre un parcours tracé.</li>
+            <li>Application pratique des notions de programmation, capteurs et robotique.</li>
+          </ul>
+          <h2>Certifications — Sélection</h2>
+          <h3>Universités &amp; plateformes (Coursera)</h3>
+          <ul lang="en">
+            <li>Agentic AI and AI Agents: A Primer for Leaders — Vanderbilt University</li>
+            <li>Introduction to Responsible AI — Google Cloud</li>
+            <li>The Unix Workbench — Johns Hopkins University</li>
+            <li>Introduction to HTML5 — University of Michigan</li>
+            <li>Interactivity with JavaScript — University of Michigan</li>
+          </ul>
+          <h3>HP LIFE — IA, Data &amp; gestion</h3>
+          <ul>
+            <li>L’IA pour les professionnels</li>
+            <li>Sciences et analyses des données</li>
+            <li>La pensée critique à l’ère de l’IA</li>
+            <li>Planification stratégique à l’ère de l’IA</li>
+            <li>Gestion de projet Agile</li>
+          </ul>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>

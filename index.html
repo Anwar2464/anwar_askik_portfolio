@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="fr" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Anwar Askik | Étudiant ingénieur en informatique, cybersécurité et IA</title>
+    <meta name="description" content="Portfolio d’Anwar Askik, étudiant ingénieur en informatique à l’EMSI Tanger, orienté cybersécurité, sécurité des réseaux et systèmes, intelligence artificielle et développement web." />
+    <meta name="author" content="Anwar Askik" />
+    <meta name="theme-color" content="#060919" />
+    <meta property="og:type" content="profile" />
+    <meta property="og:title" content="Anwar Askik, cybersécurité et IA" />
+    <meta property="og:description" content="Étudiant ingénieur en informatique à l’EMSI Tanger : parcours, projets et certifications." />
+    <meta property="og:image" content="assets/anwar-conference.jpg" />
+    <meta property="og:locale" content="fr_FR" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Anwar Askik",
+        "jobTitle": "Étudiant ingénieur en informatique",
+        "affiliation": { "@type": "CollegeOrUniversity", "name": "EMSI, École Marocaine des Sciences de l’Ingénieur" },
+        "address": { "@type": "PostalAddress", "addressLocality": "Tanger", "addressCountry": "MA" },
+        "knowsAbout": ["Cybersécurité", "Sécurité des réseaux et systèmes", "Intelligence artificielle", "Développement web"],
+        "knowsLanguage": ["ar", "fr", "en"],
+        "sameAs": ["https://github.com/anwar2464", "https://www.linkedin.com/in/anwar-askik-6b7656280/"]
+      }
+    </script>
+    <script>
+      // Avant le premier rendu : thème, animations, et intro (une fois par visite).
+      (function (d) {
+        var t, m, seen;
+        try { t = localStorage.getItem("theme"); m = localStorage.getItem("motion"); seen = sessionStorage.getItem("intro"); } catch (e) {}
+        m = (location.search.match(/[?&]motion=(on|off)/) || [])[1] || m; // repli si le stockage est bloqué
+        if (t !== "light" && t !== "dark") t = matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+        d.dataset.theme = t;
+        d.classList.add("js");
+        if (m ? m === "off" : matchMedia("(prefers-reduced-motion: reduce)").matches) d.classList.add("calm");
+        else if (!seen && !location.hash) d.classList.add("intro");
+      })(document.documentElement);
+    </script>
+    <link rel="stylesheet" href="assets/style.css" />
+    <script src="assets/app.js" defer onerror="document.documentElement.classList.remove('intro')"></script>
+  </head>
+  <body>
+    <a class="skip" href="#contenu">Aller au contenu</a>
+    <canvas id="scene" aria-hidden="true"></canvas>
+    <div class="cursor" aria-hidden="true"></div>
+
+    <header class="nav">
+      <a class="brand" href="#accueil">Anwar Askik</a>
+      <nav id="menu" aria-label="Navigation principale">
+        <a href="#parcours">Parcours</a>
+        <a href="#competences">Compétences</a>
+        <a href="#projets">Projets</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="theme" type="button" role="switch" aria-checked="false" aria-label="Mode clair">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <mask id="lune"><rect width="24" height="24" fill="#fff" /><circle class="theme-bite" cx="17" cy="7" r="7" fill="#000" /></mask>
+          <circle class="theme-disc" cx="12" cy="12" r="8" mask="url(#lune)" />
+          <path class="theme-rays" d="M12 1v2.500M12 20.500V23M1 12h2.500M20.500 12H23M4.200 4.200 6 6M18 18l1.800 1.800M4.200 19.800 6 18M18 6l1.800-1.800" />
+        </svg>
+      </button>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu"><i></i><i></i></button>
+      <span class="progress" aria-hidden="true"></span>
+    </header>
+
+    <p class="welcome" lang="en" aria-hidden="true">Welcome to my portfolio</p>
+    <button class="intro-skip" type="button">Passer l’intro</button>
+
+    <div class="motion-note" hidden>
+      <p>Votre système réduit les animations</p>
+      <button type="button" data-motion="on">Activer les animations</button>
+      <button type="button" data-motion="off">Garder ainsi</button>
+    </div>
+
+    <main id="contenu">
+      <!-- Accueil -->
+      <section id="accueil" class="hero" data-station>
+        <div class="hero-text">
+          <h1>Anwar Askik</h1>
+          <p class="hero-role">Futur ingénieur en informatique, orienté cybersécurité et intelligence artificielle</p>
+          <p class="hero-lead">Étudiant en 3ème année à l’EMSI Tanger, je construis des plateformes web et des systèmes intelligents, et je me spécialise dans la sécurité des réseaux et des systèmes.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="#projets">Voir les projets</a>
+            <a class="btn btn-ghost" href="assets/CV_Anwar_Askik.pdf" download>Télécharger le CV</a>
+          </div>
+        </div>
+        <!-- Vraie vidéo d’intro : data-video="assets/intro.mp4" (et data-video-portrait pour les téléphones).
+             Elle remplace alors la scène 3D. Absente, illisible ou trop lente : la photo s’affiche. -->
+        <figure class="hero-photo" data-video="" data-video-portrait="">
+          <picture>
+            <source srcset="assets/anwar-conference.webp" type="image/webp" />
+            <img src="assets/anwar-conference.jpg" width="572" height="715" alt="Anwar Askik prend la parole au pupitre, un drapeau marocain derrière lui" fetchpriority="high" />
+          </picture>
+        </figure>
+      </section>
+
+      <!-- Parcours -->
+      <section id="parcours" data-station>
+        <div class="wrap about">
+          <div class="about-intro">
+            <h2>Comprendre les systèmes pour mieux les protéger</h2>
+            <p class="lead">Je suis passionné par le développement informatique et l’intelligence artificielle, et la cybersécurité est la spécialité que je vise.</p>
+            <p>Mon parcours combine programmation, automatisation et conception de solutions techniques. À travers mes projets académiques et mes certifications, je développe un profil polyvalent, curieux et orienté vers l’innovation. Je souhaite contribuer à des projets concrets dans un environnement professionnel.</p>
+            <dl class="facts">
+              <div><dt>Arabe</dt><dd>Langue maternelle</dd></div>
+              <div><dt>Français</dt><dd>Courant</dd></div>
+              <div><dt>Anglais</dt><dd>Intermédiaire</dd></div>
+            </dl>
+          </div>
+
+          <ol class="timeline">
+            <li>
+              <button type="button" aria-expanded="false" aria-controls="t1"><span>Baccalauréat</span></button>
+              <div id="t1"><p>Base académique et préparation aux études techniques supérieures.</p></div>
+            </li>
+            <li>
+              <button type="button" aria-expanded="false" aria-controls="t2"><span>InnovXTech</span></button>
+              <div id="t2"><p>Apprentissage technique et développement dans des domaines orientés technologie.</p></div>
+            </li>
+            <li>
+              <button type="button" aria-expanded="true" aria-controls="t3"><span>EMSI Tanger, 3ème année</span><small>En cours</small></button>
+              <div id="t3"><p>Sciences de l’ingénieur, option Informatique, à l’École Marocaine des Sciences de l’Ingénieur. Des bases en algorithmique, programmation, réseaux et systèmes, puis une spécialisation en cybersécurité et intelligence artificielle.</p></div>
+            </li>
+            <li>
+              <button type="button" aria-expanded="false" aria-controls="t4"><span>Stage ITD ARM / Environnement Renault</span><small>2 mois</small></button>
+              <div id="t4">
+                <ul>
+                  <li>Participation à des activités d’automatisation et de programmation industrielle</li>
+                  <li>Mise en pratique des connaissances techniques dans un contexte professionnel</li>
+                  <li>Découverte et contribution à des travaux liés aux systèmes automatisés</li>
+                </ul>
+              </div>
+            </li>
+            <li>
+              <button type="button" aria-expanded="false" aria-controls="t5"><span>Projets et certifications</span></button>
+              <div id="t5"><p>Une plateforme web pour l’EMSI, deux robots programmés, et dix certifications en IA, data, systèmes et développement. <a href="#projets">Voir les projets</a></p></div>
+            </li>
+            <li class="goal">
+              <button type="button" aria-expanded="false" aria-controls="t6"><span>Ingénieur en cybersécurité et IA</span><small>Objectif</small></button>
+              <div id="t6"><p>Développer une forte expertise en cybersécurité, en data et en intelligence artificielle, au Maroc et à l’international.</p></div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- Compétences -->
+      <section id="competences" data-station>
+        <div class="wrap">
+          <h2>Sécurité, réseaux, IA et développement</h2>
+          <div class="skills">
+            <article class="panel hash">
+              <div>
+                <h3>Cybersécurité, réseaux et systèmes</h3>
+                <p>La spécialité que je construis, sur des bases en réseaux, en systèmes et en Linux / UNIX.</p>
+                <div class="hash-form">
+                  <label for="hash-input">Changez une seule lettre : près de la moitié de l’empreinte SHA-256 bascule</label>
+                  <input id="hash-input" type="text" value="Anwar Askik" maxlength="80" autocomplete="off" spellcheck="false" />
+                  <p class="hash-info" role="status"></p>
+                </div>
+              </div>
+              <div class="bits" role="img" aria-label="Les 256 bits de l’empreinte"></div>
+            </article>
+            <article class="panel tilt">
+              <h3>Intelligence artificielle</h3>
+              <ul class="list">
+                <li>IA et agents IA</li>
+                <li>IA responsable</li>
+                <li>Sciences et analyses des données</li>
+              </ul>
+            </article>
+            <article class="panel tilt">
+              <h3>Développement</h3>
+              <ul class="list">
+                <li>Programmation informatique</li>
+                <li>Web : HTML5, JavaScript</li>
+                <li>Bases de données</li>
+              </ul>
+            </article>
+            <article class="panel tilt">
+              <h3>Systèmes embarqués</h3>
+              <ul class="list">
+                <li>Arduino et commande Bluetooth</li>
+                <li>Robotique</li>
+                <li>Automatisation</li>
+              </ul>
+            </article>
+          </div>
+          <p class="soft"><strong>Ma façon de travailler</strong> Pensée critique, résolution de problèmes, organisation et planification, travail en équipe, autonomie et adaptabilité, gestion de projet Agile.</p>
+        </div>
+      </section>
+
+      <!-- Projets. data-github et data-demo : y mettre une adresse fait apparaître le bouton. -->
+      <section id="projets" data-station>
+        <div class="wrap">
+          <h2>Quatre projets, du besoin à la solution</h2>
+          <div class="projects">
+            <article class="panel project" data-github="" data-demo="">
+              <div class="preview">
+                <svg class="schema" viewBox="0 0 560 400" role="img" aria-label="Schéma : enseignants et étudiants accèdent à la plateforme, reliée à une base de données des utilisateurs et des tâches">
+                  <g class="wires"><path d="M150 120C220 120 190 200 236 200" /><path d="M150 280C220 280 190 200 236 200" /><path d="M356 200C400 200 376 136 420 136" /><path d="M356 200C400 200 376 264 420 264" /></g>
+                  <g class="flow"><path d="M150 120C220 120 190 200 236 200" pathLength="1" /><path d="M150 280C220 280 190 200 236 200" pathLength="1" /><path d="M356 200C400 200 376 136 420 136" pathLength="1" /><path d="M356 200C400 200 376 264 420 264" pathLength="1" /></g>
+                  <g class="node"><rect x="26" y="94" width="124" height="52" rx="14" /><text x="88" y="126">Enseignants</text><rect x="26" y="254" width="124" height="52" rx="14" /><text x="88" y="286">Étudiants</text></g>
+                  <g class="node main"><rect x="236" y="158" width="120" height="84" rx="18" /><text x="296" y="206">Plateforme</text></g>
+                  <g class="node"><rect x="420" y="110" width="116" height="52" rx="14" /><text x="478" y="142">Utilisateurs</text><rect x="420" y="238" width="116" height="52" rx="14" /><text x="478" y="270">Tâches</text></g>
+                  <text class="caption" x="478" y="206">Base de données</text>
+                </svg>
+              </div>
+              <div class="project-text">
+                <h3>Plateforme web de gestion des tâches pédagogiques</h3>
+                <dl>
+                  <div><dt>Besoin</dt><dd>Donner aux enseignants et étudiants de l’EMSI une alternative à Classroom adaptée à l’établissement.</dd></div>
+                  <div><dt>Solution</dt><dd>Une plateforme organisée selon les besoins pédagogiques, avec une base de données dédiée aux utilisateurs et aux tâches.</dd></div>
+                  <div><dt>Résultat</dt><dd>Projet mené à bien, de la conception au développement.</dd></div>
+                </dl>
+                <ul class="tags"><li>Développement web</li><li>Base de données</li><li>Conception</li></ul>
+                <div class="project-links"></div>
+              </div>
+            </article>
+
+            <article class="panel project" data-github="" data-demo="">
+              <div class="preview">
+                <canvas id="sim-line" role="img" aria-label="Simulation : deux capteurs lisent la ligne et corrigent la trajectoire"></canvas>
+                <p class="hint">Tracez un parcours, l’algorithme le suit</p>
+              </div>
+              <div class="project-text">
+                <h3>Robot suiveur de ligne</h3>
+                <dl>
+                  <div><dt>Besoin</dt><dd>Rendre un robot capable de suivre seul un parcours tracé.</dd></div>
+                  <div><dt>Solution</dt><dd>Des capteurs lisent la ligne et le programme corrige la direction en continu.</dd></div>
+                  <div><dt>Résultat</dt><dd>Un robot autonome, application pratique de la programmation, des capteurs et de la robotique.</dd></div>
+                </dl>
+                <ul class="tags"><li>Programmation</li><li>Capteurs</li><li>Robotique</li></ul>
+                <div class="project-links"><button class="btn btn-ghost" type="button" id="sim-next">Changer de parcours</button></div>
+              </div>
+            </article>
+
+            <article class="panel project" data-github="" data-demo="">
+              <div class="preview">
+                <canvas id="sim-bt" role="img" aria-label="Simulation : un robot piloté à distance, qui s’arrête devant les obstacles"></canvas>
+                <p class="hint" id="bt-status" role="status">Prêt</p>
+              </div>
+              <div class="project-text">
+                <h3>Robot mobile à commande Bluetooth</h3>
+                <dl>
+                  <div><dt>Besoin</dt><dd>Commander à distance les déplacements d’un robot mobile.</dd></div>
+                  <div><dt>Solution</dt><dd>Un robot conçu et programmé sur base Arduino, dont les déplacements se commandent via Bluetooth.</dd></div>
+                  <div><dt>Résultat</dt><dd>Un robot mobile piloté à distance. Essayez la simulation avec les boutons ou les flèches du clavier.</dd></div>
+                </dl>
+                <ul class="tags"><li>Arduino</li><li>Bluetooth</li><li>Programmation</li></ul>
+                <div class="project-links">
+                  <div class="pad" role="group" aria-label="Piloter le robot">
+                    <button type="button" data-drive="left" aria-label="Tourner à gauche"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6" /></svg></button>
+                    <button type="button" data-drive="up" aria-label="Avancer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 14 6-6 6 6" /></svg></button>
+                    <button type="button" data-drive="down" aria-label="Reculer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 10 6 6 6-6" /></svg></button>
+                    <button type="button" data-drive="right" aria-label="Tourner à droite"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m10 6 6 6-6 6" /></svg></button>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="panel project" data-github="" data-demo="">
+              <div class="preview">
+                <svg class="signal" viewBox="0 0 560 400" role="img" aria-label="Schéma : le signal d’un capteur dépasse un seuil et déclenche une alerte">
+                  <path class="threshold" d="M30 130H530" />
+                  <text class="caption start" x="30" y="118">Seuil d’alerte</text>
+                  <path class="trace" pathLength="1" d="M30 230C50 230 54 206 72 206s22 46 42 46 24-40 44-40 24 34 44 34 22-30 42-30 22 24 40 24 20-30 34-30 18 62 32 62 16-194 34-194 20 190 36 190 20-60 38-60 20 34 38 34 18-12 34-12" transform="translate(0 -18)" />
+                  <circle class="alert" cx="384" cy="62" r="9" />
+                  <text class="caption start" x="404" y="66">Alerte envoyée</text>
+                  <g class="node"><rect x="30" y="330" width="108" height="44" rx="12" /><text x="84" y="358">Capteurs</text><rect x="160" y="330" width="108" height="44" rx="12" /><text x="214" y="358">Analyse</text><rect x="290" y="330" width="118" height="44" rx="12" /><text x="349" y="358">Connectivité</text><rect x="430" y="330" width="100" height="44" rx="12" /><text x="480" y="358">Alerte</text></g>
+                </svg>
+              </div>
+              <div class="project-text">
+                <h3>SafeLife, bracelet d’assistance connecté</h3>
+                <dl>
+                  <div><dt>Besoin</dt><dd>Une situation d’urgence exige une communication et une assistance rapides.</dd></div>
+                  <div><dt>Solution</dt><dd>Un objet connecté capable de détecter des situations prédéfinies et de déclencher une alerte.</dd></div>
+                  <div><dt>État</dt><dd>Concept étudiant. La suite : prototype, tests, sécurité et confidentialité des données, validation professionnelle.</dd></div>
+                </dl>
+                <ul class="tags"><li>Objet connecté</li><li>Systèmes embarqués</li><li>IA</li></ul>
+                <div class="project-links"></div>
+              </div>
+            </article>
+          </div>
+          <p class="more">Mon code est sur <a href="https://github.com/anwar2464" target="_blank" rel="noopener">GitHub</a>.</p>
+        </div>
+      </section>
+
+      <!-- Certifications. Pour chaque carte, remplir si disponible :
+           data-date="Mars 2025"  data-id="ABC123"  data-url="https://…" (bouton Vérifier)  data-image="assets/certificats/nom.jpg" (aperçu) -->
+      <section id="certifications" data-station>
+        <div class="wrap">
+          <h2>Dix certifications, l’IA et les systèmes en tête</h2>
+          <div class="filters" role="group" aria-label="Filtrer les certifications">
+            <button type="button" data-filter="" aria-pressed="true">Toutes</button>
+            <button type="button" data-filter="ia" aria-pressed="false">Intelligence artificielle</button>
+            <button type="button" data-filter="it" aria-pressed="false">Systèmes et web</button>
+            <button type="button" data-filter="data" aria-pressed="false">Data et gestion</button>
+          </div>
+          <ul class="certs">
+            <li class="panel cert big" data-kind="ia" data-via="Coursera" data-date="" data-id="" data-url="" data-image=""><h3 lang="en">Agentic AI and AI Agents: A Primer for Leaders</h3><p>Vanderbilt University</p></li>
+            <li class="panel cert big" data-kind="ia" data-via="Coursera" data-date="" data-id="" data-url="" data-image=""><h3 lang="en">Introduction to Responsible AI</h3><p>Google Cloud</p></li>
+            <li class="panel cert big" data-kind="it" data-via="Coursera" data-date="" data-id="" data-url="" data-image=""><h3 lang="en">The Unix Workbench</h3><p>Johns Hopkins University</p></li>
+            <li class="panel cert" data-kind="it" data-via="Coursera" data-date="" data-id="" data-url="" data-image=""><h3 lang="en">Introduction to HTML5</h3><p>University of Michigan</p></li>
+            <li class="panel cert" data-kind="it" data-via="Coursera" data-date="" data-id="" data-url="" data-image=""><h3 lang="en">Interactivity with JavaScript</h3><p>University of Michigan</p></li>
+            <li class="panel cert" data-kind="ia" data-via="HP LIFE" data-date="" data-id="" data-url="" data-image=""><h3>L’IA pour les professionnels</h3><p>HP LIFE</p></li>
+            <li class="panel cert" data-kind="ia" data-via="HP LIFE" data-date="" data-id="" data-url="" data-image=""><h3>La pensée critique à l’ère de l’IA</h3><p>HP LIFE</p></li>
+            <li class="panel cert" data-kind="ia" data-via="HP LIFE" data-date="" data-id="" data-url="" data-image=""><h3>Planification stratégique à l’ère de l’IA</h3><p>HP LIFE</p></li>
+            <li class="panel cert" data-kind="data" data-via="HP LIFE" data-date="" data-id="" data-url="" data-image=""><h3>Sciences et analyses des données</h3><p>HP LIFE</p></li>
+            <li class="panel cert" data-kind="data" data-via="HP LIFE" data-date="" data-id="" data-url="" data-image=""><h3>Gestion de projet Agile</h3><p>HP LIFE</p></li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section id="contact" data-station>
+        <div class="wrap">
+          <h2>Un projet, un stage, une <span class="nowrap">question ?</span> Écrivez‑moi</h2>
+          <div class="actions">
+            <a class="btn btn-primary" href="mailto:askikanwar2464@gmail.com">Envoyer un e-mail</a>
+            <button class="btn btn-ghost" type="button" id="copy">Copier l’adresse</button>
+          </div>
+          <ul class="contact-list">
+            <li><span>E-mail</span><a id="mail" href="mailto:askikanwar2464@gmail.com">askikanwar2464@gmail.com</a></li>
+            <li><span>Téléphone</span><a href="tel:+212669522270">0669 52 22 70</a></li>
+            <li><span>Ville</span>Tanger, Maroc</li>
+            <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/anwar-askik-6b7656280/" target="_blank" rel="me noopener">anwar-askik</a></li>
+            <li><span>GitHub</span><a href="https://github.com/anwar2464" target="_blank" rel="me noopener">anwar2464</a></li>
+            <li><span>Instagram</span><a href="https://www.instagram.com/anwar_ask/" target="_blank" rel="me noopener">anwar_ask</a></li>
+          </ul>
+          <p class="sr" id="copy-status" role="status"></p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2026 Anwar Askik</p>
+      <button type="button" class="intro-replay">Revoir l’intro</button>
+      <button type="button" class="motion-toggle"></button>
+      <a href="cv.html">CV en ligne</a>
+    </footer>
+
+    <dialog class="sheet" aria-labelledby="sheet-title">
+      <div class="sheet-view"></div>
+      <div class="sheet-text">
+        <h2 id="sheet-title"></h2>
+        <dl></dl>
+        <div class="actions">
+          <a class="btn btn-primary" target="_blank" rel="noopener">Vérifier le certificat</a>
+          <button class="btn btn-ghost" type="button">Fermer</button>
+        </div>
+      </div>
+    </dialog>
+  </body>
+</html>

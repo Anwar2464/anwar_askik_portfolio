@@ -1,0 +1,11 @@
+# Installed by npm install, never committed
+node_modules/
+
+# Local editor and tool settings
+.claude/
+.vscode/
+
+# Old versions and personal files kept only on this computer
+archive/
+WhatsApp Image*
+anwar_portfolio.jpeg
