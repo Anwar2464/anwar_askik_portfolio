@@ -36,7 +36,7 @@
         if (t !== "light" && t !== "dark") t = matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
         d.dataset.theme = t;
         d.classList.add("js");
-        if (m ? m === "off" : matchMedia("(prefers-reduced-motion: reduce)").matches) d.classList.add("calm");
+        if (m === "off") d.classList.add("calm"); // animations toujours actives, sauf si le visiteur les coupe en bas de page
         else if (!seen && !location.hash) d.classList.add("intro");
       })(document.documentElement);
     </script>
@@ -70,12 +70,6 @@
 
     <p class="welcome" lang="en" aria-hidden="true">Welcome to my portfolio</p>
     <button class="intro-skip" type="button">Passer l’intro</button>
-
-    <div class="motion-note" hidden>
-      <p>Votre système réduit les animations</p>
-      <button type="button" data-motion="on">Activer les animations</button>
-      <button type="button" data-motion="off">Garder ainsi</button>
-    </div>
 
     <main id="contenu">
       <!-- Accueil -->

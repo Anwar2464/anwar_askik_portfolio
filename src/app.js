@@ -148,9 +148,7 @@ function setMotion(value) {
   history.replaceState(null, "", url);
   location.reload();
 }
-const note = $(".motion-note"), motionToggle = $(".motion-toggle");
-try { note.hidden = !reduced || localStorage.getItem("motion") !== null; } catch { note.hidden = !reduced || location.search.includes("motion="); }
-$$("button", note).forEach((b) => b.addEventListener("click", () => { note.hidden = true; setMotion(b.dataset.motion); }));
+const motionToggle = $(".motion-toggle");
 motionToggle.textContent = reduced ? "Activer les animations" : "Réduire les animations";
 motionToggle.addEventListener("click", () => setMotion(reduced ? "on" : "off"));
 
